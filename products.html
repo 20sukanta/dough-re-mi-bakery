@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products - Dough Re Mi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">Dough Re Mi</div>
+            <div class="header-actions">
+                <div class="cart-icon">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR95MEUVHoIa7CMfZKjE-YVEO-etjhBym7CCg&s" alt="Shopping Cart" id="cart-icon-img">
+                    <span id="cart-count">0</span>
+                </div>
+                <div class="profile-icon" id="profile-icon">
+                    <!-- Initial will be inserted here by JS -->
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="products-container">
+        <h1>Our Delicious Treats</h1>
+        <div class="product-grid">
+            <!-- Product 1: Cake -->
+            <div class="product-card" data-id="cake-01" data-name="Decadent Chocolate Cake" data-price="399.00">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=1987&auto=format&fit=crop" alt="Chocolate Cake">
+                <h3>Decadent Chocolate Cake</h3>
+                <p>A rich and moist chocolate layer cake with a silky smooth ganache.</p>
+                <p class="price">₹399.00</p>
+                <button class="btn-buy-now">Buy Now</button>
+            </div>
+
+            <!-- Product 2: Pastry -->
+            <div class="product-card" data-id="pastry-01" data-name="Strawberry Cream Pastry" data-price="69.00">
+                <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?q=80&w=1987&auto=format&fit=crop" alt="Strawberry Pastry">
+                <h3>Strawberry Cream Pastry</h3>
+                <p>Light, flaky pastry filled with fresh strawberries and sweet cream.</p>
+                <p class="price">₹69.00</p>
+                <button class="btn-buy-now">Buy Now</button>
+            </div>
+
+            <!-- Product 3: Cookies -->
+            <div class="product-card" data-id="cookies-01" data-name="Classic Chocolate Chip Cookies" data-price="129.00">
+                <img src="https://www.shutterstock.com/image-photo/assortment-baked-goods-displayed-on-600nw-2575371219.jpg" alt="Chocolate Chip Cookies">
+                <h3>Classic Chocolate Chip Cookies</h3>
+                <p>A dozen perfectly baked cookies, crispy on the outside and chewy on the inside.</p>
+                <p class="price">₹129.00</p>
+                <button class="btn-buy-now">Buy Now</button>
+            </div>
+
+            <!-- Product 4: Muffin -->
+            <div class="product-card" data-id="muffin-01" data-name="Jumbo Blueberry Muffin" data-price="59.00">
+                <img src="https://bakerbynature.com/wp-content/uploads/2016/05/JumboBlueberryCrumbMuffinsqeeeeed-1-of-1.jpg" alt="Blueberry Muffin">
+                <h3>Jumbo Blueberry Muffin</h3>
+                <p>A soft and fluffy muffin bursting with fresh blueberries.</p>
+                <p class="price">₹59.00</p>
+                <button class="btn-buy-now">Buy Now</button>
+            </div>
+
+            <!-- Product 5: Cinnamon Roll -->
+            <div class="product-card" data-id="roll-01" data-name="Gooey Cinnamon Roll" data-price="89.00">
+                <img src="https://images.unsplash.com/photo-1599785209707-a456fc1337bb?q=80&w=1974&auto=format&fit=crop" alt="Cinnamon Roll">
+                <h3>Gooey Cinnamon Roll</h3>
+                <p>A warm, gooey cinnamon roll topped with cream cheese frosting.</p>
+                <p class="price">₹89.00</p>
+                <button class="btn-buy-now">Buy Now</button>
+            </div>
+
+            <!-- Product 6: Croissant -->
+            <div class="product-card" data-id="croissant-01" data-name="Buttery Croissant" data-price="49.00">
+                <img src="https://images.unsplash.com/photo-1530610476181-d83430b64dcd?q=80&w=1935&auto=format&fit=crop" alt="Buttery Croissant">
+                <h3>Buttery Croissant</h3>
+                <p>A classic French pastry, flaky and buttery, perfect for breakfast.</p>
+                <p class="price">₹49.00</p>
+                <button class="btn-buy-now">Buy Now</button>
+            </div>
+
+            <!-- Product 7: Brownie -->
+            <div class="product-card" data-id="brownie-01" data-name="Fudgy Chocolate Brownie" data-price="79.00">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUaw07OdVeIDIdj1IcF2CryS-92lIP_-Bfbg&s" alt="Fudgy Chocolate Brownie">
+                <h3>Fudgy Chocolate Brownie</h3>
+                <p>Intensely rich and fudgy chocolate brownies for the ultimate indulgence.</p>
+                <p class="price">₹79.00</p>
+                <button class="btn-buy-now">Buy Now</button>
+            </div>
+
+            <!-- Product 8: Crackers -->
+            <div class="product-card" data-id="crackers-01" data-name="Savory Herb Crackers" data-price="99.00">
+                <img src="https://images.unsplash.com/photo-1621939514649-280e2ee25f60?q=80&w=2070&auto=format&fit=crop" alt="Savory Herb Crackers">
+                <h3>Savory Herb Crackers</h3>
+                <p>A box of crispy, savory crackers seasoned with rosemary and thyme.</p>
+                <p class="price">₹99.00</p>
+                <button class="btn-buy-now">Buy Now</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Cart Modal -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Your Cart</h2>
+            <div id="cart-items-container">
+                <p>Your cart is empty.</p>
+            </div>
+            <div class="cart-summary">
+                <strong>Total: ₹<span id="cart-total">0.00</span></strong>
+                <button class="btn-checkout" id="checkout-btn" disabled>Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Profile Modal -->
+    <div id="profile-modal" class="modal">
+        <div class="modal-content profile-content">
+            <span class="close-btn profile-close-btn">&times;</span>
+            <h2>Your Profile</h2>
+            <div class="profile-details">
+                <p><strong>Name:</strong> <span id="profile-name"></span></p>
+                <p><strong>Email:</strong> <span id="profile-email"></span></p>
+                <p><strong>Mobile:</strong> <span id="profile-mobile"></span></p>
+                <p><strong>Address:</strong> <span id="profile-address"></span></p>
+            </div>
+            <button id="logout-btn" class="btn-logout">Logout</button>
+        </div>
+    </div>
+
+    <script src="products.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Dough Re Mi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="logo">Dough Re Mi</div>
+    </header>
+
+    <main class="signup-container">
+        <div class="signup-card">
+            <h2>Create Your Account</h2>
+            <p>Join us to get the best bakery treats!</p>
+            <form id="signup-form">
+                <input type="text" id="fullname" placeholder="Full Name" required>
+                <input type="tel" id="mobile" placeholder="Mobile Number" required>
+                <input type="email" id="email" placeholder="Email ID" required>
+                <textarea id="address" placeholder="Address" rows="3" required></textarea>
+                <input type="password" id="password" placeholder="Create Password" required>
+                <input type="password" id="confirm-password" placeholder="Confirm Password" required>
+                <button type="submit" id="signup-btn">Sign Up</button>
+            </form>
+            <p class="login-link">
+                Already have an account? <a href="login.html">Login</a>
+            </p>
+        </div>
+    </main>
+
+    <script src="signup.js"></script>
+</body>
+</html>

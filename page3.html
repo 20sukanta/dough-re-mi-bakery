@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment - Dough Re Mi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">Dough Re Mi</div>
+        </div>
+    </header>
+
+    <main class="payment-container">
+        <h1>Complete Your Payment</h1>
+        <div class="payment-form-card">
+            <div class="order-summary-section">
+                <h2>Order Summary</h2>
+                <p>Items Total: <span>₹<span id="cart-total-display">0.00</span></span></p>
+            </div>
+
+            <div class="subscription-section">
+                <h3>Optional Add-on</h3>
+                <label class="subscription-option">
+                    <input type="checkbox" id="subscription-checkbox">
+                    <div>
+                        <strong>1-Year Premium Membership</strong>
+                        <small>Includes monthly special offers and free delivery!</small>
+                    </div>
+                    <span><strong>₹999.00</strong></span>
+                </label>
+            </div>
+
+            <div class="grand-total-section">
+                <p>Grand Total</p>
+                <h2>₹<span id="grand-total-display">0.00</span></h2>
+            </div>
+
+            <form id="payment-form">
+                <h2 class="payment-method-title">Choose Payment Method</h2>
+                <div class="payment-options">
+                    <label class="payment-option">
+                        <input type="radio" name="payment-method" value="card" checked>
+                        <span>Credit / Debit Card</span>
+                    </label>
+                    <label class="payment-option">
+                        <input type="radio" name="payment-method" value="upi">
+                        <span>UPI</span>
+                    </label>
+                    <label class="payment-option">
+                        <input type="radio" name="payment-method" value="cod">
+                        <span>Cash on Delivery</span>
+                    </label>
+                </div>
+
+                <div class="payment-details">
+                    <div id="card-details">
+                        <input type="text" placeholder="Card Number" required>
+                        <input type="text" placeholder="Cardholder Name" required>
+                        <div class="card-flex">
+                            <input type="text" placeholder="MM/YY" required>
+                            <input type="text" placeholder="CVV" required>
+                        </div>
+                    </div>
+                    <div id="upi-details" style="display: none;">
+                        <input type="text" placeholder="Enter your UPI ID" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-pay-now">Pay Now</button>
+            </form>
+        </div>
+    </main>
+    
+    <!-- Success Popup Modal -->
+    <div id="success-modal" class="modal">
+        <div class="modal-content success-content">
+            <h2>Order Placed Successfully!</h2>
+            <p>Thank you for your purchase. You will be redirected shortly.</p>
+        </div>
+    </div>
+
+    <script src="payment.js"></script>
+</body>
+</html>
